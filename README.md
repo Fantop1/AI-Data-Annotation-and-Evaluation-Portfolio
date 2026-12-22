@@ -22,7 +22,7 @@ A practical project involving customer service messages in English, Yoruba and N
 
 The project covers text classification, sentiment analysis, intent identification and annotation reasoning. It also includes the development of annotation guidelines and a controlled taxonomy.
 
-**Dataset:** (https://github.com/Fantop1/AI-Data-Annotation-and-Evaluation-Portfolio/blob/main/File/Multilingual_Text_Annotation_Pr.xlsx)
+**Dataset:** [Multilingual Text Annotation Workbook] (https://github.com/Fantop1/AI-Data-Annotation-and-Evaluation-Portfolio/blob/main/File/Multilingual_Text_Annotation_Pr.xlsx)
 
 ## Tools Used
 
@@ -32,5 +32,8 @@ The project covers text classification, sentiment analysis, intent identificatio
 ## About This Portfolio
 
 This portfolio documents practical exercises, annotation decisions, quality checks and project findings. It demonstrates an understanding of annotation principles and their application to real-world AI data tasks.
+
+
+
 
 
