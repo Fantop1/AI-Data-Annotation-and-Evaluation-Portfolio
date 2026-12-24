@@ -29,13 +29,12 @@ The image dataset was organized into four groups:
 
 ## Quality Assurance
 
-The completed annotations were reviewed to check:
+The completed annotations were reviewed for:
 
 - Correct image classification.
 - Appropriate object labels.
 - Accurate placement of bounding boxes.
 - Separate boxes for individual identifiable objects.
-- Removal of duplicate or unnecessary images.
 
 ## Project Outcome
 
