@@ -40,4 +40,4 @@ The completed annotations were reviewed for:
 
 The project provided practical experience in image classification, object detection, bounding-box annotation, and annotation quality review using Label Studio.
 
-[Annotated Images](https://github.com/Fantop1/AI-Data-Annotation-and-Evaluation-Portfolio/blob/main/Image_Annotation/Original_vs_Annotated_Image_Annotation_Project..pdf)
+[View Original and Annotated Images](https://github.com/Fantop1/AI-Data-Annotation-and-Evaluation-Portfolio/blob/main/Image_Annotation/Original_vs_Annotated_Image_Annotation_Project..pdf)
