@@ -28,11 +28,12 @@ The project covers text classification, sentiment analysis, intent identificatio
 ## Tools Used
 
 - Microsoft Excel
+- Label Studio
 - GitHub
 
 ## About This Portfolio
 
-This portfolio documents practical exercises, annotation decisions, quality checks and project findings. It demonstrates an understanding of annotation principles and their application to real-world AI data tasks.
+This portfolio documents practical exercises, annotation decisions, quality checks and project findings. It demonstrates an understanding of annotation principles and their application to practical AI data tasks.
 
 
 
