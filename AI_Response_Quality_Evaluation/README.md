@@ -1,4 +1,4 @@
-## 3. AI Response Quality Evaluation
+# 3. AI Response Quality Evaluation
 
 An evaluation of 25 AI responses across five categories: factual Q&A, reasoning and problem solving, summarization, instruction following, and everyday assistance.
 
