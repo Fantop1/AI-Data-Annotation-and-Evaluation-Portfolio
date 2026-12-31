@@ -4,7 +4,7 @@ A small portfolio project: time-stamped action annotation of 8 short video clips
 
 ## Files
 
-- `Video_Annotations.xlsx`
+- Video_Annotations_Xlsx
   - **Annotations:** the main sheet, with 27 labelled segments
   - **Video list:** file name, activity, scene and length of each clip
   - **Guidelines:** short version of the rules below
@@ -26,8 +26,8 @@ A small portfolio project: time-stamped action annotation of 8 short video clips
 
 | Column | What goes in it |
 |---|---|
-| Video | Clip ID, e.g. `Vid_001` |
-| Start / End | Time from the start of the clip, `mm:ss.00` |
+| Video | Clip ID, e.g. Vid_001 |
+| Start / End | Time from the start of the clip, mm:ss.00 |
 | Duration | End minus Start (formula, don't type over it) |
 | Subject | Who or what is doing the action |
 | Action label | Short label from the list below |
@@ -42,22 +42,22 @@ A small portfolio project: time-stamped action annotation of 8 short video clips
 3. Describe only what can be seen. Don't guess at intentions or anything off screen.
 4. Repeated movements (typing, mopping, scrubbing) stay as one segment.
 5. If something is unclear, say so in **Notes** instead of guessing.
-6. Write labels in lowercase, with underscores between words (`step_over`).
+6. Write labels in lowercase, with underscores between words ( step_over).
 7. Use the same label for the same kind of action across clips.
 
 ## Action labels
 
 | Group | Labels |
 |---|---|
-| Movement | `walk`, `step_over`, `approach`, `leave` |
-| Posture and exercise | `stand_wide`, `squat_down`, `hold_squat`, `stand_up`, `sit` |
-| Handling objects | `pick_up`, `lift`, `lower`, `lift_and_drop`, `serve` |
-| Tasks | `stir`, `type`, `sweep`, `wash`, `wipe` |
-| Looking | `watch`, `look_at` |
+| Movement | walk, step_over, approach, leave |
+| Posture and exercise | stand_wide, squat_down, hold_squat, stand_up, sit |
+| Handling objects | pick_up, lift, lower, lift_and_drop, serve |
+| Tasks | stir, type, sweep, wash, wipe |
+| Looking | watch, look_at |
 
 ## Editing
 
-- Enter times in full, e.g. `00:13.50`.
+- Enter times in full, e.g. 00:13.50.
 - When adding a row, copy the Duration formula from the row above.
 - Add any new label to the list above before using it.
 
